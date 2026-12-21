@@ -697,7 +697,7 @@ export default function TattoDiary() {
     return () => setConflictHandler(null);
   }, []);
 
-  // Reminder cards (see RemindersSection) the master has deleted (via the «⋯»
+  // Reminder cards (карточки напоминаний) the master has deleted (via the «⋯»
   // menu's «Удалить», or a swipe) or snoozed («Отложить …») — so they stay out
   // of the feed even though the underlying overdue/healing condition hasn't
   // changed. Keyed by a stable per-reminder string (see reminderKeys), not by
@@ -2463,7 +2463,7 @@ export default function TattoDiary() {
   const viewedSession = viewEntry?.kind === 'session' ? viewClient?.sessions.find((s) => s.id === viewEntry.id) ?? null : null;
   const viewedConsultation = viewEntry?.kind === 'consultation' ? viewClient?.consultations.find((c) => c.id === viewEntry.id) ?? null : null;
 
-  // Reminders (see RemindersSection), minus whatever the master has closed —
+  // Reminders (карточки напоминаний), minus whatever the master has closed —
   // computed once and shared by the toolbar badge, «Задачи», and «Мастер».
   // Один снимок времени на все четыре ленты — раньше каждая читала часы сама
   // (todayISO()/Date.now()); поведение то же, но теперь оно детерминировано.
