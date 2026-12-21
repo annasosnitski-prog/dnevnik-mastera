@@ -668,7 +668,6 @@ export function NavFab({ active, onNavigate, moduleFlags, adminBadges, onCreate,
         <button
           type="button"
           className={mainClasses.join(" ")}
-          style={minimalism ? { width: MINIMAL_HUB_SIZE, height: MINIMAL_HUB_SIZE } : undefined}
           aria-label={open ? "Закрыть меню" : "Открыть меню (долгое нажатие — быстрое создание)"}
           aria-expanded={open}
           onPointerDown={handleHubPointerDown}
