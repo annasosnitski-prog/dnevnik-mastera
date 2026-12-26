@@ -12,8 +12,8 @@ test('minimal toolbar keeps every destination fully visible', () => {
   assert.match(minimalCss, /:root\[data-theme='light'\][\s\S]*?--minimal-icon-color:\s*#785014/);
 });
 
-test('minimal home hub renders a real high-contrast dollar mark', () => {
-  assert.match(navSource, /className="nav-fab__minimal-home-mark"[^>]*>\$<\/span>/);
+test('minimal home hub renders a thin SVG dollar mark', () => {
+  assert.match(navSource, /className="nav-fab__minimal-home-mark"[^>]*>\s*<svg[\s\S]*?<\/svg>\s*<\/span>/);
   assert.match(minimalCss, /\.nav-fab__minimal-home-mark \{[\s\S]*?z-index:\s*3;[\s\S]*?color:\s*var\(--minimal-icon-color\)/);
   assert.match(minimalCss, /\.nav-fab--minimal \.nav-fab__main--minimal::before \{\s*content:\s*none;/);
 });
